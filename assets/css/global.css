@@ -1,0 +1,517 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #1A1F36;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* Paleta institucional */
+:root {
+    --color-primary: #5A0C28;
+    --color-primary-dark: #3E071B;
+    --color-gold: #D4AF37;
+    --color-gold-dark: #B38F2A;
+    --color-gray-bg: #F9F8FC;
+    --color-border: #EDEFF2;
+    --shadow-md: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+    --transition: all 0.25s ease;
+}
+
+/* =========================================================
+   HEADER FIJO Y NAVEGACIÓN
+   ========================================================= */
+.shared-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1100;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.top-bar {
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 0.85rem;
+    padding: 0.5rem 0;
+}
+
+.top-bar-container,
+.main-header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar-left span i {
+    margin-right: 8px;
+    color: var(--color-gold);
+}
+
+.main-header {
+    background: white;
+    padding: 0.2rem 0;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-img {
+    display: block;
+    height: 54px;
+    width: auto;
+    max-width: 200px;
+    object-fit: contain;
+    padding: 0.25rem 0;
+}
+
+/* Navegación desktop */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: translateX(-50%) scale(1);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-gold);
+    border-radius: 50%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.25s ease;
+}
+
+.nav-link {
+    position: relative;
+    font-family: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    color: #2D3748;
+    font-size: 0.95rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: 6px;
+    transition: color 0.25s ease;
+}
+
+.nav-link i {
+    font-size: 0.75rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-primary);
+}
+
+/* Submenu */
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+    min-width: 220px;
+    z-index: 1001;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    overflow: hidden;
+    animation: fadeDown 0.2s ease;
+}
+
+.submenu a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    border-left: 3px solid transparent;
+}
+
+.submenu a:hover {
+    background: #FFF9E8;
+    border-left-color: var(--color-gold);
+    padding-left: 1.8rem;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navegación Mobile */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.mobile-menu {
+    display: none;
+    background: white;
+    border-top: 1px solid var(--color-border);
+    padding: 1rem 0;
+}
+
+.mobile-nav-link {
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #2D3748;
+    display: block;
+}
+
+@media (max-width: 992px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* =========================================================
+   CONTENEDORES Y TÍTULOS DE SECCIÓN COMPARTIDOS
+   ========================================================= */
+.section-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--color-primary);
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: var(--color-gold);
+    margin: 0.8rem auto 0;
+    border-radius: 4px;
+}
+
+/* =========================================================
+   MODAL DE BECA
+   ========================================================= */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0.2s, opacity 0.2s;
+}
+
+.modal-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal-container {
+    background: white;
+    border-radius: 32px;
+    max-width: 500px;
+    width: 90%;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 0 30px 40px rgba(0, 0, 0, 0.3);
+    border-top: 6px solid var(--color-gold);
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1.2rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #999;
+}
+
+.modal-close:hover {
+    color: var(--color-primary);
+}
+
+.modal-container h3 {
+    color: var(--color-primary);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.form-beca input,
+.form-beca select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--color-border);
+    border-radius: 60px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-beca input:focus,
+.form-beca select:focus {
+    border-color: var(--color-gold);
+}
+
+.form-beca button {
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    width: 100%;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-beca button:hover {
+    background: var(--color-primary-dark);
+}
+
+/* =========================================================
+   TOAST DE NOTIFICACIÓN
+   ========================================================= */
+.toast-modal {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.9);
+    background: white;
+    border-radius: 60px;
+    padding: 1rem 2rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 2200;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    border-left: 6px solid var(--color-gold);
+    font-weight: 500;
+}
+
+.toast-modal.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) scale(1);
+}
+
+.toast-modal.success {
+    border-left-color: #2e7d32;
+}
+
+.toast-modal.error {
+    border-left-color: #c62828;
+}
+
+.toast-modal i {
+    font-size: 1.5rem;
+}
+
+/* =========================================================
+   FOOTER COMPARTIDO
+   ========================================================= */
+.shared-footer {
+    background: var(--color-primary-dark);
+    color: #ffffff;
+    padding: 3rem 1.5rem 1.5rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.footer-section h3 {
+    color: var(--color-gold);
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.footer-logo-img {
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 1rem;
+    filter: brightness(0) invert(1);
+}
+
+.footer-link {
+    color: #e2e8f0;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-link:hover {
+    color: var(--color-gold);
+    padding-left: 5px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-icon {
+    background: var(--color-gold);
+    color: var(--color-primary-dark);
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    background: white;
+    color: var(--color-primary);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .footer-section h3 {
+        font-size: 1rem;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* =========================================================
+   ANIMACIONES Y SCROLLBAR DEL CHATBOT
+   ========================================================= */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 6px 25px rgba(212, 175, 55, 0.4);
+    }
+    50% {
+        box-shadow: 0 6px 35px rgba(212, 175, 55, 0.6);
+    }
+}
+
+@keyframes bounce {
+    0%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-6px);
+    }
+}
+
+.chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: #e9ecef;
+    border-radius: 10px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #c0c4c8;
+    border-radius: 10px;
+}
+
+.btn-suggestion {
+    transition: all 0.2s ease;
+}

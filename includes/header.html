@@ -1,0 +1,48 @@
+<header class="shared-header">
+    <nav class="main-header">
+        <div class="main-header-container">
+            <a href="{{BASE}}index.html" class="logo-link">
+                <img src="{{BASE}}assets/img/logo_actualizado.webp" alt="Red Educativa México" class="logo-img">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="{{BASE}}index.html" class="nav-link">Inicio</a></li>
+                <li><a href="{{BASE}}pages/nosotros.html" class="nav-link">Acerca de Nosotros</a></li>
+                <li style="position: relative;">
+                    <button class="nav-link" id="btnOfertaDesktop" type="button">
+                        Oferta Educativa <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="desktopSubmenu" class="submenu" style="display: none;">
+                        <a href="{{BASE}}pages/oferta-educativa.html">Programas Formativos</a>
+                        <a href="{{BASE}}pages/acuerdo286.html">Ruta/Sep-286</a>
+                        <a href="{{BASE}}pages/carreras-policiales.html">Programas Seguridad Pública</a>
+                        <a href="{{BASE}}pages/ingles.html">Certificación de Idiomas</a>
+                    </div>
+                </li>                
+                <li><a href="{{BASE}}pages/noticias.html" class="nav-link">Noticias</a></li>
+                <li><a href="{{BASE}}pages/contacto.html" class="nav-link">Contacto</a></li>
+                <li><a href="{{BASE}}pages/login.html" class="nav-link">Login</a></li>
+            </ul>
+            <button class="menu-toggle" id="mobileMenuToggle" type="button"><i class="fas fa-bars"></i></button>
+        </div>
+
+        <div id="mobileMenuPanel" class="mobile-menu">
+            <nav class="mobile-nav">
+                <a href="{{BASE}}index.html" class="mobile-nav-link">Inicio</a>
+                <a href="{{BASE}}pages/nosotros.html" class="mobile-nav-link">Acerca de Nosotros</a>
+                <button id="mobileOfertaBtn" type="button"
+                    style="background:none; border:none; width:100%; text-align:left; padding:0.75rem 1.5rem; font-weight:600; display:flex; justify-content:space-between;">
+                    Oferta Educativa <i class="fas fa-chevron-down" id="mobileChevron"></i>
+                </button>
+                <div id="mobileSubmenuList" style="display:none; padding-left:1.5rem;">
+                    <a href="{{BASE}}pages/oferta-educativa.html" class="mobile-nav-link">Programas Formativos</a>
+                    <a href="{{BASE}}pages/acuerdo286.html" class="mobile-nav-link">Ruta/Sep-286</a>
+                    <a href="{{BASE}}pages/carreras-policiales.html" class="mobile-nav-link">Seguridad Pública</a>
+                    <a href="{{BASE}}pages/ingles.html" class="mobile-nav-link">Certificación de Idiomas</a>
+                </div>            
+                <a href="{{BASE}}pages/noticias.html" class="mobile-nav-link">Noticias</a>
+                <a href="{{BASE}}pages/contacto.html" class="mobile-nav-link">Contacto</a>
+                <a href="{{BASE}}pages/login.html" class="mobile-nav-link">Login</a>
+            </nav>
+        </div>
+    </nav>
+</header>
