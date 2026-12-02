@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Fundacion Red Educativa México - Educación con Validez Oficial</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel='stylesheet' href='assets/css/global.css'>
+    <link rel='stylesheet' href='assets/css/home.css'>
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <main>
+        <!-- CARRUSEL HERO FULL WIDTH -->
+        <div class="hero-carousel">
+            <div class="carousel-slides-container">
+                <div class="carousel-slide-full active" style="background-image: url('./assets/img/img4.jpg');">
+                </div>
+                <div class="carousel-slide-full" style="background-image: url('./assets/img/img2.jpg');">
+                </div>
+                <div class="carousel-slide-full" style="background-image: url('assets/img/img3.jpg');">
+                </div>
+            </div>
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1 class="hero-title">Inserte texto llamativo</h1>
+                    <p class="hero-subtitle">Descubre nuestros programas con validez SEP. Modalidades presencial, en
+                        línea e híbrida. Acompañamiento personalizado.</p>
+                </div>
+            </div>
+            <button class="carousel-btn-full carousel-prev-full"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn-full carousel-next-full"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots">
+                <button class="dot-full active" data-index="0"></button>
+                <button class="dot-full" data-index="1"></button>
+                <button class="dot-full" data-index="2"></button>
+            </div>
+        </div>
+
+        <!-- Oferta Educativa -->
+        <section class="oferta-destacada">
+            <div class="section-container">
+                <h2 class="section-title">Oferta Educativa</h2>
+                <div class="oferta-grid">
+                    <div class="oferta-card">
+                        <div class="oferta-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Programas Formativos</h3>
+                        <p>Bachillerato y carreras ejecutivas.</p><a href="oferta-educativa.html"
+                            class="btn-oferta">Conocer más</a>
+                    </div>
+                    <div class="oferta-card">
+                        <div class="oferta-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3>Ruta / SEP-286</h3>
+                        <p>Acredita tu nivel medio superior de forma acelerada.</p><a href="acuerdo286.html"
+                            class="btn-oferta">Conocer más</a>
+                    </div>
+                    <div class="oferta-card">
+                        <div class="oferta-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Seguridad Pública</h3>
+                        <p>Especialización para profesionales de la seguridad.</p><a href="carreras-policiales.html"
+                            class="btn-oferta">Conocer más</a>
+                    </div>
+                    <div class="oferta-card">
+                        <div class="oferta-icon"><i class="fas fa-language"></i></div>
+                        <h3>Certificación de Idiomas</h3>
+                        <p>Inglés con validez internacional.</p><a href="ingles.html" class="btn-oferta">Conocer más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOLICITAR BECA -->
+        <section class="beca-section">
+            <div style="max-width: 700px; margin: 0 auto;">
+                <h2 style="color: white; margin-bottom: 1rem;">¡Oportunidad de Beca!</h2>
+                <p style="margin-bottom: 2rem; opacity: 0.95;">Apoyos económicos para estudiantes destacados. Completa
+                    tus datos y uno de nuestros asesores te contactará.</p>
+                <button id="openModalBtn" class="btn-beca"><i class="fas fa-graduation-cap"></i> Solicitar beca</button>
+            </div>
+        </section>
+
+        <section class="noticias-section">
+            <div class="section-container">
+                <h2 class="section-title">Credenciales</h2>
+                <div class="noticias-grid">
+                    <div style="grid-column:1/-1; text-align:center; padding:2rem;">Tenemos alianzas con instituciones reconocidas</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="shared-footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <img src="assets/img/logo_actualizado.webp" alt="Fundación Red Educativa" class="footer-logo-img">
+                <p>Excelencia académica con respaldo oficial.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Fundación Red Educativa Mexico</h3>
+                <p>Plataforma integral de evaluación, acreditación y homologación de programas educativos.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><a href="tel:8000440189" class="footer-link"><i class="fas fa-phone"></i> 800 0440 189</a></p>
+                <p><a href="mailto:admin@rededucativamexico.org" class="footer-link"><i class="fas fa-envelope"></i>
+                        admin@rededucativamexico.org</a></p>
+                <div class="social-icons"><a href="https://web.facebook.com/RedEduMex/" class="social-icon"><i
+                            class="fab fa-facebook-f"></i></a><a href="https://www.instagram.com/rededucativamexico/"
+                        class="social-icon"><i class="fab fa-instagram"></i></a><a
+                        href="https://www.tiktok.com/@rededucativamex" class="social-icon"><i
+                            class="fab fa-tiktok"></i></a><a href="https://x.com/RPre4t" class="social-icon"><i
+                            class="fab fa-twitter"></i></a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Red Educativa México. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DE BECA -->
+    <div id="becaModal" class="modal-overlay">
+        <div class="modal-container">
+            <span class="modal-close" id="closeModalBtn">&times;</span>
+            <h3>Solicitar Beca</h3>
+            <form class="form-beca" id="becaForm">
+                <input type="text" name="nombre" placeholder="Nombre completo *" required>
+                <input type="email" name="email" placeholder="Correo electrónico *" required>
+                <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp *" required>
+                <select name="programa" required>
+                    <option value="">Selecciona programa de interés</option>
+                    <option>Programas Formativos (Bachillerato/Ejecutivas)</option>
+                    <option>Ruta SEP-286</option>
+                    <option>Seguridad Pública</option>
+                    <option>Certificación de Idiomas</option>
+                </select>
+                <button type="submit">Enviar solicitud <i class="fas fa-paper-plane"></i></button>
+            </form>
+            <p style="font-size: 0.75rem; margin-top: 1rem; text-align: center; color: gray;">Tus datos serán tratados
+                confidencialmente.</p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICACIÓN -->
+    <div id="notificationToast" class="toast-modal">
+        <i id="toastIcon" class="fas fa-check-circle"></i>
+        <span id="toastMessage">Mensaje</span>
+    </div>
+
+    <!-- Contenedor para el chatbot flotante -->
+    <div id="chatbot-root"></div>
+    
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+</body>
+
+</html>
