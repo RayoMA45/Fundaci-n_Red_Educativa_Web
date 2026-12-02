@@ -1,8 +1,3 @@
-/* =========================================================
-   ESTILOS DE PORTADA (HOME) - RED EDUCATIVA MÉXICO
-   ========================================================= */
-
-/* ========== HERO CARRUSEL FULL WIDTH ========== */
 .hero-carousel {
     position: relative;
     width: 100%;
@@ -70,7 +65,6 @@
     opacity: 0.95;
 }
 
-/* Controles carrusel */
 .carousel-btn-full {
     position: absolute;
     top: 50%;
@@ -150,7 +144,6 @@
     }
 }
 
-/* ========== BENEFICIOS ========== */
 .beneficios-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -185,7 +178,6 @@
     color: var(--color-primary);
 }
 
-/* ========== OFERTA EDUCATIVA ========== */
 .oferta-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -238,7 +230,6 @@
     color: var(--color-primary-dark);
 }
 
-/* ========== SECCIÓN BECA ========== */
 .beca-section {
     background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
     padding: 3.5rem 1.5rem;
@@ -266,7 +257,6 @@
     transform: translateY(-3px);
 }
 
-/* ========== NOTICIAS ========== */
 .noticias-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -307,7 +297,6 @@
     margin-top: 0.5rem;
 }
 
-/* ========== MODAL DE NOTICIA COMPLETA ========== */
 .modal-noticia {
     position: fixed;
     top: 0;
@@ -419,5 +408,463 @@
 
     .modal-noticia-content {
         padding: 0 20px 20px 20px;
+    }
+}
+
+.ventajas-interactive-section {
+    background-color: var(--color-gray-bg);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.ventajas-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 3rem;
+}
+
+.ventajas-header .section-title {
+    margin-bottom: 1.2rem;
+}
+
+.ventajas-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(90, 12, 40, 0.08);
+    color: var(--color-primary);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    padding: 0.4rem 1.1rem;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+
+.ventajas-badge i {
+    color: var(--color-gold-dark);
+}
+
+.ventajas-subtitle {
+    color: #4A5568;
+    font-size: 1.05rem;
+}
+
+.ventajas-tabs-wrapper {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.ventajas-tab-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.ventaja-tab-btn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    text-align: left;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    padding: 1.1rem 1.25rem;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: inherit;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.ventaja-tab-btn:hover {
+    border-color: var(--color-gold);
+    transform: translateX(4px);
+}
+
+.ventaja-tab-btn .tab-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: #FEF5E8;
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    transition: var(--transition);
+}
+
+.ventaja-tab-btn .tab-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.ventaja-tab-btn .tab-text strong {
+    font-size: 0.98rem;
+    color: #1A1F36;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.ventaja-tab-btn .tab-text span {
+    font-size: 0.82rem;
+    color: #718096;
+    margin-top: 2px;
+}
+
+.ventaja-tab-btn .tab-arrow {
+    color: #CBD5E0;
+    font-size: 0.85rem;
+    transition: var(--transition);
+}
+
+.ventaja-tab-btn.active {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    border-color: var(--color-primary);
+    box-shadow: 0 12px 24px rgba(90, 12, 40, 0.2);
+}
+
+.ventaja-tab-btn.active .tab-icon {
+    background: var(--color-gold);
+    color: var(--color-primary-dark);
+}
+
+.ventaja-tab-btn.active .tab-text strong {
+    color: #ffffff;
+}
+
+.ventaja-tab-btn.active .tab-text span {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.ventaja-tab-btn.active .tab-arrow {
+    color: var(--color-gold);
+    transform: translateX(3px);
+}
+
+.ventajas-panel-container {
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 2.8rem;
+    border: 1px solid var(--color-border);
+    border-top: 5px solid var(--color-gold);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+}
+
+.ventaja-panel {
+    display: none;
+    width: 100%;
+    animation: fadePanel 0.35s ease;
+}
+
+.ventaja-panel.active {
+    display: block;
+}
+
+@keyframes fadePanel {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel-top-tag {
+    display: inline-block;
+    background: #FEF5E8;
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0.35rem 1rem;
+    border-radius: 40px;
+    margin-bottom: 1rem;
+}
+
+.ventaja-panel h3 {
+    font-size: 1.85rem;
+    color: var(--color-primary);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.25;
+}
+
+.panel-desc {
+    font-size: 1.05rem;
+    color: #2D3748;
+    line-height: 1.7;
+    margin-bottom: 1.8rem;
+}
+
+.panel-highlights {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-bottom: 2.2rem;
+}
+
+.panel-highlights li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.98rem;
+    color: #1A1F36;
+    font-weight: 500;
+}
+
+.panel-highlights li i {
+    color: var(--color-gold-dark);
+    font-size: 1.15rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.btn-ventaja-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--color-primary);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0.95rem 2.2rem;
+    border-radius: 60px;
+    border: 2px solid var(--color-primary);
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: var(--transition);
+}
+
+.btn-ventaja-cta:hover {
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-primary-dark);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 992px) {
+    .ventajas-tabs-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .ventajas-tab-list {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+        scrollbar-width: thin;
+    }
+
+    .ventaja-tab-btn {
+        min-width: 240px;
+        flex-shrink: 0;
+    }
+
+    .ventaja-tab-btn:hover {
+        transform: translateY(-3px);
+    }
+
+    .ventajas-panel-container {
+        padding: 2rem 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .ventaja-panel h3 {
+        font-size: 1.5rem;
+    }
+
+    .btn-ventaja-cta {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.ventajas-mobile-controls {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .ventajas-tabs-wrapper {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .ventajas-tab-list {
+        display: block;
+    }
+
+    .ventaja-tab-btn {
+        display: none;
+        width: 100%;
+        min-width: unset;
+        cursor: default;
+    }
+
+    .ventaja-tab-btn.active {
+        display: flex;
+    }
+
+    .ventaja-tab-btn:hover {
+        transform: none;
+    }
+
+    .ventaja-tab-btn .tab-arrow {
+        display: none;
+    }
+
+    .ventajas-mobile-controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+    .ventaja-nav-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid var(--color-border);
+        background: #ffffff;
+        color: var(--color-primary);
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        transition: var(--transition);
+    }
+
+    .ventaja-nav-btn:hover,
+    .ventaja-nav-btn:active {
+        background: var(--color-primary);
+        color: var(--color-gold);
+        border-color: var(--color-primary);
+    }
+
+    .ventajas-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .ventaja-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: none;
+        background: #CBD5E0;
+        cursor: pointer;
+        transition: all 0.25s ease;
+    }
+
+    .ventaja-dot.active {
+        background: var(--color-gold);
+        width: 26px;
+        border-radius: 20px;
+    }
+
+    .ventajas-panel-container {
+        padding: 2rem 1.4rem;
+    }
+}
+
+.alianzas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.alianza-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+    transition: var(--transition);
+}
+
+.alianza-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-gold);
+    box-shadow: var(--shadow-md);
+}
+
+.alianza-avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: var(--color-gold);
+    border: 2px solid var(--color-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.05rem;
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+}
+
+.alianza-state {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    background: #FEF5E8;
+    padding: 0.25rem 0.75rem;
+    border-radius: 40px;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.4px;
+}
+
+.alianza-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1A1F36;
+    margin-bottom: 0.25rem;
+    line-height: 1.25;
+}
+
+.alianza-card p {
+    font-size: 0.85rem;
+    color: #4A5568;
+    line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+    .alianzas-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .alianza-card {
+        padding: 1.25rem;
+        border-radius: 20px;
+    }
+
+    .alianza-avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 0.95rem;
     }
 }

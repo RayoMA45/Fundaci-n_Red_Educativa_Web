@@ -5,12 +5,13 @@
     <meta charset='utf-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>Fundacion Red Educativa México - Educación con Validez Oficial</title>
-    
+
     <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
     <link rel='stylesheet' href='assets/css/global.css'>
     <link rel='stylesheet' href='assets/css/home.css'>
 </head>
@@ -77,7 +78,7 @@
             </div>
         </section>
 
-        <!-- SECCIÓN SOLICITAR BECA -->
+        <!-- SECCIÓN SOLICITAR BECA 
         <section class="beca-section">
             <div style="max-width: 700px; margin: 0 auto;">
                 <h2 style="color: white; margin-bottom: 1rem;">¡Oportunidad de Beca!</h2>
@@ -85,13 +86,268 @@
                     tus datos y uno de nuestros asesores te contactará.</p>
                 <button id="openModalBtn" class="btn-beca"><i class="fas fa-graduation-cap"></i> Solicitar beca</button>
             </div>
+        </section> -->
+
+        <section class="ventajas-interactive-section" id="ventajas">
+            <div class="section-container">
+                <div class="ventajas-header">
+                    <h2 class="section-title">Nuestras Ventajas</h2>
+                </div>
+
+                <div class="ventajas-tabs-wrapper" id="ventajasWrapper">
+                    <!-- Columna izquierda: Pestañas (en móvil solo se muestra la activa) -->
+                    <div class="ventajas-tab-list" role="tablist" aria-label="Ventajas de Red Educativa México">
+                        <button class="ventaja-tab-btn active" role="tab" aria-selected="true" data-ventaja="becas">
+                            <span class="tab-icon"><i class="fas fa-percent"></i></span>
+                            <div class="tab-text">
+                                <strong>Acceso a becas con el 50%</strong>
+                                <span>Apoyo económico directo</span>
+                            </div>
+                            <i class="fas fa-chevron-right tab-arrow"></i>
+                        </button>
+
+                        <button class="ventaja-tab-btn" role="tab" aria-selected="false" data-ventaja="alcance">
+                            <span class="tab-icon"><i class="fas fa-map-marked-alt"></i></span>
+                            <div class="tab-text">
+                                <strong>Mayor alcance territorial</strong>
+                                <span>Presencia en 26 estados</span>
+                            </div>
+                            <i class="fas fa-chevron-right tab-arrow"></i>
+                        </button>
+
+                        <button class="ventaja-tab-btn" role="tab" aria-selected="false" data-ventaja="modalidad">
+                            <span class="tab-icon"><i class="fas fa-laptop-house"></i></span>
+                            <div class="tab-text">
+                                <strong>Modalidad Personalizada</strong>
+                                <span>Virtual, presencial o híbrida</span>
+                            </div>
+                            <i class="fas fa-chevron-right tab-arrow"></i>
+                        </button>
+
+                        <button class="ventaja-tab-btn" role="tab" aria-selected="false" data-ventaja="alternativa">
+                            <span class="tab-icon"><i class="fas fa-door-open"></i></span>
+                            <div class="tab-text">
+                                <strong>Alternativa real de ingreso</strong>
+                                <span>Sin límites de cupo tradicional</span>
+                            </div>
+                            <i class="fas fa-chevron-right tab-arrow"></i>
+                        </button>
+
+                        <button class="ventaja-tab-btn" role="tab" aria-selected="false" data-ventaja="comunidad">
+                            <span class="tab-icon"><i class="fas fa-users"></i></span>
+                            <div class="tab-text">
+                                <strong>Creamos una comunidad</strong>
+                                <span>Tiempos optimizados a tu medida</span>
+                            </div>
+                            <i class="fas fa-chevron-right tab-arrow"></i>
+                        </button>
+                    </div>
+
+                    <!-- Controles de Carrusel (Ocultos en PC, visibles solo en móvil) -->
+                    <div class="ventajas-mobile-controls">
+                        <button type="button" class="ventaja-nav-btn" id="ventajaPrevBtn" aria-label="Ventaja anterior">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="ventajas-dots" id="ventajasDots">
+                            <button type="button" class="ventaja-dot active" data-index="0"
+                                aria-label="Ventaja 1"></button>
+                            <button type="button" class="ventaja-dot" data-index="1" aria-label="Ventaja 2"></button>
+                            <button type="button" class="ventaja-dot" data-index="2" aria-label="Ventaja 3"></button>
+                            <button type="button" class="ventaja-dot" data-index="3" aria-label="Ventaja 4"></button>
+                            <button type="button" class="ventaja-dot" data-index="4" aria-label="Ventaja 5"></button>
+                        </div>
+                        <button type="button" class="ventaja-nav-btn" id="ventajaNextBtn"
+                            aria-label="Siguiente ventaja">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Columna derecha: Tus mismos paneles dinámicos -->
+                    <div class="">
+                        <!-- Columna derecha: Panel dinámico que cambia al dar clic -->
+                        <div class="ventajas-panel-container">
+
+                            <!-- Panel 1: Becas 50% -->
+                            <div class="ventaja-panel active" id="panel-becas" role="tabpanel">
+                                <div class="panel-top-tag">Beneficio Económico</div>
+                                <h3>Acceso a becas con el 50%</h3>
+                                <p class="panel-desc">
+                                    Facilitamos el acceso a la educación media superior y superior mediante un programa
+                                    institucional de becas del <strong>50% de descuento</strong>, permitiendo que el
+                                    factor económico no detenga tu crecimiento académico ni profesional.
+                                </p>
+                                <ul class="panel-highlights">
+                                    <li><i class="fas fa-check-circle"></i> Aplicable en Bachillerato, Carreras
+                                        Ejecutivas y Titulación SEP 286.</li>
+                                    <li><i class="fas fa-check-circle"></i> Trámite sencillo y asignación directa sin
+                                        procesos burocráticos complejos.</li>
+                                    <li><i class="fas fa-check-circle"></i> Colegiaturas congeladas y planes accesibles
+                                        durante todo tu programa.</li>
+                                </ul>
+                                <div class="panel-actions">
+                                    <button class="btn-ventaja-cta"
+                                        onclick="document.getElementById('becaModal').classList.add('active')">
+                                        <i class="fas fa-graduation-cap"></i> Solicitar mi Beca del 50%
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Panel 2: Mayor alcance territorial -->
+                            <div class="ventaja-panel" id="panel-alcance" role="tabpanel">
+                                <div class="panel-top-tag">Cobertura Nacional</div>
+                                <h3>Mayor alcance territorial</h3>
+                                <p class="panel-desc">
+                                    Somos el movimiento de profesionalización más grande en México, con presencia activa
+                                    en <strong>26 estados de la República</strong>, respaldados por sedes físicas,
+                                    equipos de trabajo y convenios institucionales.
+                                </p>
+                                <ul class="panel-highlights">
+                                    <li><i class="fas fa-check-circle"></i> Estudia desde cualquier municipio o estado
+                                        sin necesidad de trasladarte.</li>
+                                    <li><i class="fas fa-check-circle"></i> Respaldo de alianzas con gobiernos
+                                        estatales, municipios y sindicatos.</li>
+                                    <li><i class="fas fa-check-circle"></i> Certificados y títulos con validez oficial
+                                        en todo el país ante la SEP.</li>
+                                </ul>
+                                <div class="panel-actions">
+                                    <a href="nosotros.html#convenios" class="btn-ventaja-cta">
+                                        <i class="fas fa-map-marker-alt"></i> Ver presencia nacional
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Panel 3: Modalidad Personalizada -->
+                            <div class="ventaja-panel" id="panel-modalidad" role="tabpanel">
+                                <div class="panel-top-tag">Flexibilidad Total</div>
+                                <h3>Modalidad Personalizada</h3>
+                                <p class="panel-desc">
+                                    Entendemos que cada estudiante tiene compromisos distintos. Por ello ofrecemos
+                                    esquemas <strong>100% virtuales, híbridos o presenciales</strong> con acompañamiento
+                                    académico continuo.
+                                </p>
+                                <ul class="panel-highlights">
+                                    <li><i class="fas fa-check-circle"></i> Diseñado para personas adultas con actividad
+                                        laboral o responsabilidades familiares.</li>
+                                    <li><i class="fas fa-check-circle"></i> Plataforma digital disponible las 24 horas
+                                        para avanzar a tu propio ritmo.</li>
+                                    <li><i class="fas fa-check-circle"></i> Asesoría personalizada de docentes
+                                        especializados en cada área temática.</li>
+                                </ul>
+                                <div class="panel-actions">
+                                    <a href="oferta-educativa.html" class="btn-ventaja-cta">
+                                        <i class="fas fa-book-open"></i> Explorar programas
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Panel 4: Alternativa -->
+                            <div class="ventaja-panel" id="panel-alternativa" role="tabpanel">
+                                <div class="panel-top-tag">Inclusión Educativa</div>
+                                <h3>Alternativa para quienes no alcanzaron lugar</h3>
+                                <p class="panel-desc">
+                                    Somos una <strong>alternativa real y con validez oficial</strong> para todas
+                                    aquellas personas que no alcanzaron un espacio en los programas escolares
+                                    tradicionales o que buscan retomar sus estudios sin perder años.
+                                </p>
+                                <ul class="panel-highlights">
+                                    <li><i class="fas fa-check-circle"></i> Sin exámenes de admisión excluyentes ni
+                                        listas de espera interminables.</li>
+                                    <li><i class="fas fa-check-circle"></i> Opciones aceleradas: Bachillerato en 2 meses
+                                        (Acuerdo 286) o 2 años en línea.</li>
+                                    <li><i class="fas fa-check-circle"></i> Carreras Ejecutivas en línea en tan solo 2
+                                        años y medio con RVOE oficial.</li>
+                                </ul>
+                                <div class="panel-actions">
+                                    <button class="btn-ventaja-cta"
+                                        onclick="document.getElementById('becaModal').classList.add('active')">
+                                        <i class="fas fa-user-check"></i> Asegurar mi lugar hoy
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Panel 5: Creamos una comunidad -->
+                            <div class="ventaja-panel" id="panel-comunidad" role="tabpanel">
+                                <div class="panel-top-tag">Acompañamiento y Red</div>
+                                <h3>Creamos una comunidad con tiempos optimizados</h3>
+                                <p class="panel-desc">
+                                    Creamos una comunidad de aprendizaje colaborativo mediante <strong>tiempos
+                                        optimizados, dependiendo de la necesidad específica</strong> de cada estudiante
+                                    o grupo de trabajo.
+                                </p>
+                                <ul class="panel-highlights">
+                                    <li><i class="fas fa-check-circle"></i> Reconocemos tus habilidades adquiridas de
+                                        manera autodidacta o laboral.</li>
+                                    <li><i class="fas fa-check-circle"></i> Planes de estudio enfocados en competencias
+                                        prácticas y certificaciones CONOCER.</li>
+                                    <li><i class="fas fa-check-circle"></i> Red de networking con miles de egresados y
+                                        profesionistas en todo México.</li>
+                                </ul>
+                                <div class="panel-actions">
+                                    <button class="btn-ventaja-cta"
+                                        onclick="document.getElementById('becaModal').classList.add('active')">
+                                        <i class="fas fa-hands-helping"></i> Unirme a la comunidad
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section class="noticias-section">
             <div class="section-container">
-                <h2 class="section-title">Credenciales</h2>
-                <div class="noticias-grid">
-                    <div style="grid-column:1/-1; text-align:center; padding:2rem;">Tenemos alianzas con instituciones reconocidas</div>
+                <h2 class="section-title">Convenios y Presencia en 26 Estados</h2>
+                <div class="alianzas-grid">
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">RM</div>
+                        <div>
+                            <span class="alianza-state">Sinaloa</span>
+                            <h4>Dr. Rodolfo Monreal Ávila</h4>
+                            <p>Coordinador Gral. de DTyPE del Estado de Sinaloa</p>
+                        </div>
+                    </div>
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">JB</div>
+                        <div>
+                            <span class="alianza-state">Coahuila</span>
+                            <h4>Ing. Jaime Bueno Zertuche</h4>
+                            <p>Titular de IEEA del Estado de Coahuila</p>
+                        </div>
+                    </div>
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">AG</div>
+                        <div>
+                            <span class="alianza-state">Monterrey</span>
+                            <h4>Mtro. Adrián de la Garza</h4>
+                            <p>Alcalde de Monterrey</p>
+                        </div>
+                    </div>
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">MK</div>
+                        <div>
+                            <span class="alianza-state">Querétaro</span>
+                            <h4>Lic. Mauricio Kuri González</h4>
+                            <p>Gobernador del Estado de Querétaro</p>
+                        </div>
+                    </div>
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">ML</div>
+                        <div>
+                            <span class="alianza-state">Quintana Roo</span>
+                            <h4>Lic. María E. Lezama Espinosa</h4>
+                            <p>Gobernadora del Estado de Quintana Roo</p>
+                        </div>
+                    </div>
+                    <div class="alianza-card">
+                        <div class="alianza-avatar">ES</div>
+                        <div>
+                            <span class="alianza-state">Guerrero</span>
+                            <h4>Mtra. Evelyn Cecia Salgado P.</h4>
+                            <p>Gobernadora del Estado de Guerrero</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -156,7 +412,7 @@
 
     <!-- Contenedor para el chatbot flotante -->
     <div id="chatbot-root"></div>
-    
+
     <script src="assets/js/main.js"></script>
     <script src="assets/js/home.js"></script>
 </body>

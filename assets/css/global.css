@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
 }
 
 body {
@@ -131,7 +132,6 @@ body {
     color: var(--color-primary);
 }
 
-/* Submenu */
 .submenu {
     position: absolute;
     top: 100%;
@@ -182,6 +182,12 @@ body {
     font-size: 1.6rem;
     color: var(--color-primary);
     cursor: pointer;
+}
+
+.mobile-nav button, 
+#mobileOfertaBtn {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 1rem;
 }
 
 .mobile-menu {
