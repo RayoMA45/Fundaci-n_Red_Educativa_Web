@@ -78,15 +78,33 @@
             </div>
         </section>
 
-        <!-- SECCIÓN SOLICITAR BECA 
+        <!-- SECCIÓN SOLICITAR BECA -->
         <section class="beca-section">
-            <div style="max-width: 700px; margin: 0 auto;">
-                <h2 style="color: white; margin-bottom: 1rem;">¡Oportunidad de Beca!</h2>
-                <p style="margin-bottom: 2rem; opacity: 0.95;">Apoyos económicos para estudiantes destacados. Completa
-                    tus datos y uno de nuestros asesores te contactará.</p>
-                <button id="openModalBtn" class="btn-beca"><i class="fas fa-graduation-cap"></i> Solicitar beca</button>
+            <div class="beca-container">
+                <!-- Columna izquierda: Título y texto -->
+                <div class="beca-content">
+                    <span class="beca-tag">
+                        <i class="fas fa-award"></i> Convocatoria Abierta
+                    </span>
+                    <h2>¡Oportunidad de Beca Académica!</h2>
+                    <p>Apoyos económicos para estudiantes destacados. Completa tus datos y uno de nuestros asesores
+                        educativos te contactará.</p>
+
+                    <div class="beca-highlights">
+                        <span><i class="fas fa-check-circle"></i> Validez oficial SEP</span>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Botón de acción -->
+                <div class="beca-action">
+                    <button id="openModalBtn" class="btn-beca" type="button">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Solicitar beca</span>
+                        <i class="fas fa-arrow-right arrow-icon"></i>
+                    </button>
+                </div>
             </div>
-        </section> -->
+        </section>
 
         <section class="ventajas-interactive-section" id="ventajas">
             <div class="section-container">
@@ -97,16 +115,7 @@
                 <div class="ventajas-tabs-wrapper" id="ventajasWrapper">
                     <!-- Columna izquierda: Pestañas (en móvil solo se muestra la activa) -->
                     <div class="ventajas-tab-list" role="tablist" aria-label="Ventajas de Red Educativa México">
-                        <button class="ventaja-tab-btn active" role="tab" aria-selected="true" data-ventaja="becas">
-                            <span class="tab-icon"><i class="fas fa-percent"></i></span>
-                            <div class="tab-text">
-                                <strong>Acceso a becas con el 50%</strong>
-                                <span>Apoyo económico directo</span>
-                            </div>
-                            <i class="fas fa-chevron-right tab-arrow"></i>
-                        </button>
-
-                        <button class="ventaja-tab-btn" role="tab" aria-selected="false" data-ventaja="alcance">
+                        <button class="ventaja-tab-btn active" role="tab" aria-selected="false" data-ventaja="alcance">
                             <span class="tab-icon"><i class="fas fa-map-marked-alt"></i></span>
                             <div class="tab-text">
                                 <strong>Mayor alcance territorial</strong>
@@ -167,33 +176,8 @@
                         <!-- Columna derecha: Panel dinámico que cambia al dar clic -->
                         <div class="ventajas-panel-container">
 
-                            <!-- Panel 1: Becas 50% -->
-                            <div class="ventaja-panel active" id="panel-becas" role="tabpanel">
-                                <div class="panel-top-tag">Beneficio Económico</div>
-                                <h3>Acceso a becas con el 50%</h3>
-                                <p class="panel-desc">
-                                    Facilitamos el acceso a la educación media superior y superior mediante un programa
-                                    institucional de becas del <strong>50% de descuento</strong>, permitiendo que el
-                                    factor económico no detenga tu crecimiento académico ni profesional.
-                                </p>
-                                <ul class="panel-highlights">
-                                    <li><i class="fas fa-check-circle"></i> Aplicable en Bachillerato, Carreras
-                                        Ejecutivas y Titulación SEP 286.</li>
-                                    <li><i class="fas fa-check-circle"></i> Trámite sencillo y asignación directa sin
-                                        procesos burocráticos complejos.</li>
-                                    <li><i class="fas fa-check-circle"></i> Colegiaturas congeladas y planes accesibles
-                                        durante todo tu programa.</li>
-                                </ul>
-                                <div class="panel-actions">
-                                    <button class="btn-ventaja-cta"
-                                        onclick="document.getElementById('becaModal').classList.add('active')">
-                                        <i class="fas fa-graduation-cap"></i> Solicitar mi Beca del 50%
-                                    </button>
-                                </div>
-                            </div>
-
                             <!-- Panel 2: Mayor alcance territorial -->
-                            <div class="ventaja-panel" id="panel-alcance" role="tabpanel">
+                            <div class="ventaja-panel active" id="panel-alcance" role="tabpanel">
                                 <div class="panel-top-tag">Cobertura Nacional</div>
                                 <h3>Mayor alcance territorial</h3>
                                 <p class="panel-desc">
@@ -295,6 +279,12 @@
                 </div>
             </div>
         </section>
+
+        <div class="section-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+                <path d="M0,32 C360,80 1080,-10 1440,38 L1440,70 L0,70 Z"></path>
+            </svg>
+        </div>
 
         <section class="noticias-section">
             <div class="section-container">
