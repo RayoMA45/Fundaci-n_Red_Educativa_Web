@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Fundación Red Educativa México</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos globales y específicos de noticias -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/contacto.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <main>
+        <section class="hero-contacto">
+            <div class="hero-content">
+                <h1>Contacto - Estamos para Ayudarte</h1>
+                <p>Estamos aquí para ayudarte. Si tienes preguntas sobre nuestros programas, necesitas asesoría
+                    académica o deseas más información, no dudes en escribirnos.</p>
+            </div>
+        </section>
+
+        <section class="contacto-section">
+            <div class="container">
+                <div class="grid-2cols">
+                    <!-- Columna izquierda: información -->
+                    <div>
+                        <h2
+                            style="font-size:1.8rem; font-weight:700; color:#5A0C28; margin-bottom:30px; position:relative; padding-bottom:15px;">
+                            <i class="fas fa-info-circle" style="margin-right:10px; color:#D4AF37;"></i>
+                            Información de Contacto
+                            <span
+                                style="position:absolute; bottom:0; left:0; width:80px; height:4px; background:#D4AF37; border-radius:4px;"></span>
+                        </h2>
+                        <!-- Tarjeta Teléfono -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h3>Teléfono</h3>
+                                <p>800 0440 189</p>
+                                <p style="font-size:0.85rem; color:#6b7280;">Línea gratuita nacional</p>
+                            </div>
+                        </div>
+                        <!-- Tarjeta Correo -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h3>Correo Electrónico</h3>
+                                <p>admin@rededucativamexico.org</p>
+                                <p style="font-size:0.85rem; color:#6b7280;">Atención de lunes a viernes</p>
+                            </div>
+                        </div>
+                        <!-- Tarjeta Oficina -->
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h3>Oficina Central</h3>
+                                <p>Cuernavaca, MOR</p>
+                                <p style="font-size:0.85rem; color:#6b7280;">Horario de atención: 9:00 - 18:00 hrs</p>
+                            </div>
+                        </div>
+                        <!-- Horarios -->
+                        <div class="horario-card">
+                            <h4
+                                style="display:flex; align-items:center; gap:10px; font-size:1.2rem; font-weight:600; color:#5A0C28; margin-bottom:20px;">
+                                <i class="fas fa-clock" style="color:#D4AF37;"></i> Horarios de Atención
+                            </h4>
+                            <div class="horario-item"><span style="font-weight:600;">Lunes a Viernes</span><span>9:00 -
+                                    18:00 hrs</span></div>
+                            <div class="horario-item"><span style="font-weight:600;">Sábados</span><span>9:00 - 14:00
+                                    hrs</span></div>
+                            <div class="horario-item"><span style="font-weight:600;">Domingos</span><span>Cerrado</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha: formulario -->
+                    <div>
+                        <h2
+                            style="font-size:1.8rem; font-weight:700; color:#5A0C28; margin-bottom:30px; position:relative; padding-bottom:15px;">
+                            <i class="fas fa-paper-plane" style="margin-right:10px; color:#D4AF37;"></i>
+                            Envíanos un Mensaje
+                            <span
+                                style="position:absolute; bottom:0; left:0; width:80px; height:4px; background:#D4AF37; border-radius:4px;"></span>
+                        </h2>
+                        <div class="form-container">
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label>Nombre Completo *</label>
+                                    <input type="text" id="nombre" class="form-control"
+                                        placeholder="Ingresa tu nombre completo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Correo Electrónico *</label>
+                                    <input type="email" id="email" class="form-control" placeholder="ejemplo@correo.com"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Teléfono *</label>
+                                    <input type="tel" id="telefono" class="form-control" placeholder="10 dígitos"
+                                        maxlength="10" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Motivo *</label>
+                                    <select id="motivo" class="form-control" required>
+                                        <option value="">Selecciona el motivo de tu mensaje</option>
+                                        <option value="Información general">Información general</option>
+                                        <option value="Información sobre servicios">Información sobre servicios</option>
+                                        <option value="Información sobre Ruta 286">Información sobre Ruta 286</option>
+                                        <option value="Soporte técnico">Soporte técnico</option>
+                                        <option value="Sugerencias o comentarios">Sugerencias o comentarios</option>
+                                        <option value="Otros">Otros</option>
+                                    </select>
+                                </div>
+                                <div class="form-group" id="mensajeGroup" style="display: none;">
+                                    <label>Mensaje *</label>
+                                    <textarea id="mensaje" class="form-control" rows="5"
+                                        placeholder="Describe tu consulta, duda o solicitud..."></textarea>
+                                </div>
+                                <button type="submit" id="submitBtn" class="btn-submit"><i
+                                        class="fas fa-paper-plane"></i> Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="map-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.99799345793!2d-99.22906052419621!3d18.931482956492346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cddfb650be3997%3A0x9dd675969ba43e0f!2sUniversidad%20IMPE!5e0!3m2!1ses-419!2smx!4v1775060284960!5m2!1ses-419!2smx"
+                        width="100%" height="400" loading="lazy" title="Ubicación de Red Educativa México"
+                        allowFullScreen style="border:0; display:block;">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="notificationToast" class="toast-modal"><i id="toastIcon" class="fas fa-check-circle"></i><span
+            id="toastMessage">Mensaje</span></div>
+
+    <div id="footer-container"></div>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/contacto.js"></script>
+</body>
+
+</html>

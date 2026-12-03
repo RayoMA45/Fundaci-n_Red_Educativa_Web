@@ -71,6 +71,17 @@ document.addEventListener('DOMContentLoaded', () => {
         initHeaderMenus();
     }
 
+    const footerContainer = document.getElementById('footer-container');
+    if (footerContainer) {
+        const basePath = window.location.pathname.includes('/pages/') ? '../' : './';
+        fetch(`${basePath}includes/footer.html`)
+            .then(res => res.text())
+            .then(html => {
+                footerContainer.innerHTML = html.replaceAll('{{BASE}}', basePath);
+            })
+            .catch(err => console.error('Error al cargar el footer:', err));
+    }
+    
     // ---------------------------------------------------------
     // 2. INICIALIZAR EMAILJS
     // ---------------------------------------------------------

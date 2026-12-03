@@ -1,0 +1,360 @@
+/* =========================================================
+   ESTILOS DE PÁGINA DE NOTICIAS - RED EDUCATIVA MÉXICO
+   ========================================================= */
+
+/* Encabezado superior de Noticias */
+.noticias-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1.5rem 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.noticias-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(212, 175, 55, 0.16);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    color: var(--color-gold);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.45rem 1.1rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.noticias-hero h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.noticias-hero h1 span {
+    color: var(--color-gold);
+}
+
+.noticias-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Sección principal */
+.noticias-main {
+    background-color: var(--color-gray-bg);
+    padding: 3.5rem 1.5rem 5rem;
+    min-height: 60vh;
+}
+
+/* Controles: Filtros y Buscador */
+.noticias-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-bottom: 2.5rem;
+}
+
+.categorias-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.filtro-btn {
+    font-family: inherit;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    color: #2D3748;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55rem 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.filtro-btn:hover {
+    border-color: var(--color-gold);
+    color: var(--color-primary);
+}
+
+.filtro-btn.active {
+    background: var(--color-primary);
+    color: #ffffff;
+    border-color: var(--color-primary);
+}
+
+.buscador-box {
+    position: relative;
+    min-width: 260px;
+    flex-grow: 1;
+    max-width: 340px;
+}
+
+.buscador-box i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777777;
+    font-size: 0.9rem;
+}
+
+.buscador-box input {
+    font-family: inherit;
+    width: 100%;
+    padding: 0.65rem 1rem 0.65rem 2.5rem;
+    border-radius: 50px;
+    border: 1px solid var(--color-border);
+    background: #ffffff;
+    font-size: 0.92rem;
+    color: #1A1F36;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.buscador-box input:focus {
+    border-color: var(--color-gold);
+}
+
+/* Cuadrícula de Cards */
+.noticias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 2rem;
+}
+
+.noticia-card {
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.noticia-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-gold);
+    box-shadow: 0 14px 30px rgba(90, 12, 40, 0.1);
+}
+
+.noticia-img-wrapper {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background-color: #3E071B;
+}
+
+.noticia-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.noticia-card:hover .noticia-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.noticia-categoria-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: rgba(62, 7, 27, 0.88);
+    backdrop-filter: blur(4px);
+    color: var(--color-gold);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.noticia-body {
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.noticia-fecha {
+    font-size: 0.85rem;
+    color: #8C1D40;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.noticia-titulo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1A1F36;
+    line-height: 1.35;
+    margin-bottom: 0.75rem;
+}
+
+.noticia-resumen {
+    font-size: 0.95rem;
+    color: #4B5563;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Botón alineado siempre al fondo de la tarjeta */
+.noticia-footer {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.btn-leer-mas {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.noticia-card:hover .btn-leer-mas {
+    color: #8C1D40;
+    gap: 12px;
+}
+
+.sin-resultados {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3.5rem 1rem;
+    background: #ffffff;
+    border-radius: 24px;
+    border: 1px solid var(--color-border);
+    color: #4B5563;
+}
+
+/* Modal de Noticia Completa */
+.modal-noticia {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    z-index: 2100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.modal-noticia.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-noticia-container {
+    background: #ffffff;
+    border-radius: 28px;
+    max-width: 820px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+}
+
+.modal-noticia-close {
+    position: sticky;
+    top: 18px;
+    float: right;
+    margin: 18px 18px 0 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    background: #ffffff;
+    color: var(--color-primary);
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    z-index: 10;
+    transition: all 0.2s ease;
+}
+
+.modal-noticia-close:hover {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+.modal-noticia-content {
+    padding: 0 2.2rem 2.2rem;
+}
+
+.modal-noticia-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.modal-noticia-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.modal-noticia-content h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    line-height: 1.25;
+    margin-bottom: 1.2rem;
+}
+
+.modal-noticia-texto p {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: #2D3748;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .noticias-hero h1 {
+        font-size: 2rem;
+    }
+
+    .buscador-box {
+        max-width: 100%;
+    }
+
+    .modal-noticia-content {
+        padding: 0 1.4rem 1.8rem;
+    }
+
+    .modal-noticia-content h2 {
+        font-size: 1.45rem;
+    }
+}

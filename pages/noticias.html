@@ -1,22 +1,72 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="es">
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Fundacion Red Educativa México - Educación con Validez Oficial</title>
-    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fundación Red Educativa México</title>
+
     <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts: Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel='stylesheet' href='../assets/css/global.css'>
-    <link rel='stylesheet' href='../assets/css/home.css'>
-    <script src='../assets/js/home.js'></script>
-    <script src='../assets/js/main.js'></script>
+
+    <!-- Estilos globales y específicos de noticias -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/noticias.css">
 </head>
 <body>
+    <!-- Header reutilizable -->
     <div id="header-container"></div>
-    <div>NOTICIAS</div>
+
+    <main>
+        <!-- Encabezado de la sección -->
+        <section class="noticias-hero">
+            <div class="section-container section-title">
+                <div>
+                    <h1>Noticias y <span>Comunicados</span></h1>
+                </div>                
+                <p>Entérate de las últimas convocatorias, ceremonias de graduación, convenios y novedades académicas de nuestra comunidad.</p>
+            </div>
+        </section>
+
+        <!-- Barra de filtros y buscador -->
+        <section class="noticias-main">
+            <div class="section-container">
+                <div class="noticias-controls">
+                    <div class="categorias-filtros" id="categoriasFiltros">
+                        <button class="filtro-btn active" data-categoria="Todas">Todas</button>
+                        <button class="filtro-btn" data-categoria="Convocatorias">Convocatorias</button>
+                        <button class="filtro-btn" data-categoria="Académico">Académico</button>
+                        <button class="filtro-btn" data-categoria="Eventos">Eventos</button>
+                    </div>
+
+                    <div class="buscador-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="buscadorNoticias" placeholder="Buscar noticia...">
+                    </div>
+                </div>
+
+                <!-- Grid dinámico de cards -->
+                <div id="noticiasGrid" class="noticias-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer reutilizable -->
+    <div id="footer-container"></div>
+
+    <!-- Modal para leer la noticia completa -->
+    <div id="noticiaModal" class="modal-noticia">
+        <div class="modal-noticia-container">
+            <button class="modal-noticia-close" id="closeNoticiaModalBtn" type="button" aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalNoticiaContent" class="modal-noticia-content"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/noticias.js"></script>
 </body>
 </html>

@@ -1,0 +1,314 @@
+.hero-nosotros {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* Banner de color dorado y linea debajo del parrafo*/
+.hero-content h1 span {
+    color: var(--color-gold);
+}
+
+.hero-content h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.hero-content p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Sección fundación */
+.fundacion-section {
+    padding: 80px 20px;
+    background: white;
+}
+
+.fundacion-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.fundacion-texto h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.fundacion-texto h2 span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    height: 4px;
+    background: var(--color-gold);
+    border-radius: 4px;
+}
+
+.fundacion-texto p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #374151;
+    margin-bottom: 20px;
+}
+
+.stats-card {
+    background: linear-gradient(145deg, #5A0C28, #8c1d40);
+    border-radius: 30px;
+    padding: 40px 30px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 25px 40px rgba(90, 12, 40, 0.25);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 35px 55px rgba(90, 12, 40, 0.35);
+}
+
+.stats-icon {
+    font-size: 4rem;
+    color: var(--color-gold);
+    margin-bottom: 20px;
+}
+
+.stats-number {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    line-height: 1;
+    color: #e8fbfa;
+}
+
+.stats-label {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    margin-bottom: 25px;
+}
+
+.stats-badges {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.stats-badge {
+    background: rgba(212, 175, 55, 0.18);
+    border: 1px solid var(--color-gold);
+    border-radius: 40px;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Misión y valores */
+.mision-valores {
+    padding: 80px 20px;
+    background: #fafafc;
+}
+
+.mv-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 70px;
+}
+
+.mv-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px 35px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mv-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 45px rgba(140, 29, 64, 0.1);
+}
+
+.mv-card.mision {
+    border-left: 8px solid #8c1d40;
+}
+
+.mv-card.valores {
+    border-left: 8px solid var(--color-gold);
+}
+
+.mv-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.mv-header i {
+    font-size: 2.2rem;
+    background: rgba(212, 175, 55, 0.1);
+    padding: 15px;
+    border-radius: 16px;
+}
+
+.mv-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin: 0;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.mv-header h2 span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background: var(--color-gold);
+    border-radius: 4px;
+}
+
+.valores-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.valores-lista li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.valores-lista li i {
+    color: #8c1d40;
+    font-size: 1.3rem;
+    margin-top: 2px;
+}
+
+.valores-lista li strong {
+    color: var(--color-primary);
+}
+
+/* Director */
+.director-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.director-title {
+    text-align: center;
+    font-size: clamp(2rem, 6vw, 2.5rem);
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 50px;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.director-title span {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: var(--color-gold);
+    border-radius: 4px;
+}
+
+.director-card {
+    background: white;
+    border-radius: 32px;
+    padding: 50px 45px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 50px;
+    align-items: center;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.director-card:hover {
+    box-shadow: 0 30px 60px rgba(90, 12, 40, 0.1);
+    transform: translateY(-6px);
+}
+
+.director-foto {
+    text-align: center;
+}
+
+.director-foto img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--color-gold);
+    box-shadow: 0 15px 30px rgba(140, 29, 64, 0.2);
+}
+
+.director-info h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.director-info .cargo {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-gold);
+    margin-bottom: 20px;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 15px;
+    display: inline-block;
+}
+
+.director-info p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #374151;
+    margin-bottom: 16px;
+}
+
+.director-info .frase {
+    font-style: italic;
+    border-left: 4px solid var(--color-gold);
+    padding-left: 20px;
+    margin-top: 20px;
+}
